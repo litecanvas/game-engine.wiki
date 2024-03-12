@@ -73,12 +73,6 @@ ovalfill(x, y, rx, ry, color = 0): void
 // draw a outline ellipse
 oval(x, y, rx, ry, color = 0): void
 
-// draw a color-filled polygon
-polyfill(points: number[], color = 0): void
-
-// draw a outline polygon
-poly(points: number[], color = 0): void
-
 // draw a line
 line(x1, y1, x2, y2, color = 0): void
 
