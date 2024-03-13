@@ -135,7 +135,7 @@ blendmode(value = 'source-over'): void
 
 ```ts
 // play a predefined sound
-// note: `n` must be a sound index (from 0 to 15)
+// note: `n` must be a sound index (from 0 to 7)
 sfx(n = 0, volume = 1, pitch = 0, randomness: number|null): AudioBufferSourceNode
 
 // also, you can play a ZzFX array of params
