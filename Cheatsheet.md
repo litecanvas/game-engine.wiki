@@ -1,6 +1,6 @@
 ## Default Palette Color
 
-![image](https://github.com/litecanvas/engine/assets/1798830/1f5f50c6-f1fb-4472-ab60-4b9778d8adec)
+![color palette](https://github.com/litecanvas/engine/assets/1798830/86a40605-d726-422d-9765-1827610a759b)
 
 ## Game Configuration
 
@@ -25,7 +25,7 @@ settings.parent = document.body
 settings.fps = 60
 
 // the canvas background color
-// accept: null or integer (from 0 to 15)
+// accept: null or integer (a color from 0 to 7)
 settings.background = 0
 
 // enable smooth drawing
@@ -42,6 +42,10 @@ settings.tappingInterval = 100;
 
 // export all functions to global context
 settings.global = true
+
+
+// list of plugins to load
+settings.plugins = []
 ```
 
 ## Drawing
@@ -52,7 +56,7 @@ settings.global = true
  */
 
 // clear the canvas
-// all color argument is a integer (from 0 to 15)
+// all color arguments is a integer from 0 to 7
 clear(color: null|number): void
 
 // draw a color-filled rectangle
