@@ -2,6 +2,8 @@
 
 ![color palette](https://github.com/litecanvas/engine/assets/1798830/86a40605-d726-422d-9765-1827610a759b)
 
+> 8-color palette inspired by https://lospec.com/palette-list/sweetie-16
+
 ## Game Configuration
 
 ```ts
