@@ -18,7 +18,10 @@ settings.loop = { init: function, update: function, draw: function}
 settings.fullscreen = true
 
 // the game screen size
-settings.width = opts.height = undefined
+settings.width = settings.height = undefined
+
+// scale the canvas to fill the screen
+settings.autoscale = true
 
 // the canvas wrapper
 settings.parent = document.body
@@ -28,13 +31,10 @@ settings.fps = 60
 
 // the canvas background color
 // accept: null or integer (a color from 0 to 7)
-settings.background = 0
+settings.background = null
 
 // enable smooth drawing
 settings.antialias = true
-
-// scale the canvas
-settings.autoscale = true
 
 // disables antialias and force integer scales
 settings.pixelart = false
@@ -44,7 +44,6 @@ settings.tappingInterval = 100;
 
 // export all functions to global context
 settings.global = true
-
 
 // list of plugins to load
 settings.plugins = []
