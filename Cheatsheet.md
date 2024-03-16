@@ -11,7 +11,7 @@
 litecanvas(settings = {});
 
 // the game loop callbacks
-// if undefined, use these global functions: init(), update(dt), draw()
+// by default will set these global functions: window.init(), window.update(dt), window.draw()
 settings.loop = { init: function, update: function, draw: function}
 
 // make the game screen fill the entire screen
@@ -155,7 +155,11 @@ sfx(ZzFXparams: Array, volume = 1, pitch = 0, randomness: number|null): AudioBuf
 ```ts
 // check a collision between two rectangles
 // all arguments are required and must be numbers
-collision(x1, y1, w1, h1, x2, y2, w2, h2): boolean
+rectcol(x1, y1, w1, h1, x2, y2, w2, h2): boolean
+
+// check a collision between two circles
+// all arguments are required and must be numbers
+circcol(x1, y1, r1, x2, y2, r2): boolean
 
 // Generates a pseudo-random float between min (inclusive) and max (exclusive)
 rand(min = 0, max = 1.0): number;
@@ -172,6 +176,7 @@ choose(arr: Array): any
 
 // Calculates a linear (interpolation) value over `t`.
 // example: lerp(10, 20, 0.5) returns 15
+// learn more: https://gamedev.net/tutorials/programming/general-and-gameplay-programming/a-brief-introduction-to-lerp-r4954/
 lerp(a: number, b: number, t: number): number
 
 // Convert degrees to radians
