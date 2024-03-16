@@ -154,11 +154,11 @@ sfx(ZzFXparams: Array, volume = 1, pitch = 0, randomness: number|null): AudioBuf
 ```ts
 // check a collision between two rectangles
 // all arguments are required and must be numbers
-rectcol(x1, y1, w1, h1, x2, y2, w2, h2): boolean
+colrect(x1, y1, w1, h1, x2, y2, w2, h2): boolean
 
 // check a collision between two circles
 // all arguments are required and must be numbers
-circcol(x1, y1, r1, x2, y2, r2): boolean
+colcirc(x1, y1, r1, x2, y2, r2): boolean
 
 // Generates a pseudo-random float between min (inclusive) and max (exclusive)
 rand(min = 0, max = 1.0): number;
