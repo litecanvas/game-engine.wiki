@@ -141,12 +141,12 @@ blendmode(value = 'source-over'): void
 ```ts
 // play a predefined sound
 // note: `n` must be a sound index (from 0 to 7)
-sfx(n = 0, volume = 1, pitch = 0, randomness: number|null): AudioBufferSourceNode
+sfx(n = 0, volume = 1, pitch = 0, randomness = 0): AudioBufferSourceNode
 
 // also, you can play a ZzFX array of params
 // see: https://killedbyapixel.github.io/ZzFX/
 // example: sfx([2,.05,598,.07,0,.19,0,1.32,9.9,-70,0,0,0,0,0,0,.3,.02,0,.04])
-sfx(ZzFXparams: Array, volume = 1, pitch = 0, randomness: number|null): AudioBufferSourceNode
+sfx(ZzFXparams: Array, volume = 1, pitch = 0, randomness = 0): AudioBufferSourceNode
 ```
 
 ## Math
