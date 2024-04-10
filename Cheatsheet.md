@@ -239,7 +239,7 @@ sign(n: number): number
 
 ## Globals
 
-```ts
+```js
 // the game canvas
 CANVAS: HTMLCanvasElement
 
