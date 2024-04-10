@@ -237,7 +237,7 @@ sqrt(n: number): number
 sign(n: number): number
 ```
 
-Globals
+## Globals
 
 ```ts
 // the game canvas
