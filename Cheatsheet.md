@@ -102,6 +102,9 @@ text(x, y, text: string, color = 0, size: number|null, font = 'monospace'): void
 // see: https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/textBaseline
 textalign(align = 'start', baseline = 'top'): void
 
+// set the default font family
+textfont(fontName: string): void
+
 /**
  * IMAGE DRAWING-RELATED FUNCTIONS
  */
