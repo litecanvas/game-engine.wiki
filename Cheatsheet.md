@@ -253,7 +253,7 @@ CANVAS: HTMLCanvasElement
 CANVAS.ctx
 
 // the game canvas wrapper
-PARENT: HTMLElement
+CANVAS: HTMLElement
 
 // the game screen width
 WIDTH: number
