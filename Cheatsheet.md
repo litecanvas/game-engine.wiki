@@ -250,10 +250,7 @@ CANVAS: HTMLCanvasElement
 
 // the game canvas 2d context
 // see: https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D
-CANVAS.ctx
-
-// the game canvas wrapper
-CANVAS: HTMLElement
+CANVAS.ctx: CanvasRenderingContext2D
 
 // the game screen width
 WIDTH: number
