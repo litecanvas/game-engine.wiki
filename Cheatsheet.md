@@ -23,8 +23,8 @@ settings.width = settings.height = undefined
 // scale the canvas to fill the screen
 settings.autoscale = true
 
-// the canvas wrapper
-settings.parent = document.body
+// the canvas wrapper (by default a new canvas is created)
+settings.canvas = null
 
 // target FPS
 settings.fps = 60
@@ -62,6 +62,7 @@ settings.plugins = []
 
 // clear the canvas
 // all color arguments is a integer from 0 to 7
+// alias: cls(...)
 clear(color: null|number): void
 
 // draw a color-filled rectangle
@@ -95,6 +96,7 @@ linestyle(width = 1, join = 'miter', dash = null): void
  */
 
 // draw a text
+// alias: print( ... )
 text(x, y, text: string, color = 0, size: number|null, font = 'monospace'): void
 
 // set the text alignment and baseline
@@ -171,7 +173,7 @@ colcirc(x1, y1, r1, x2, y2, r2): boolean
 rand(min = 0, max = 1.0): number;
 
 // Generates a pseudo-random integer between min (inclusive) and max (inclusive)
-randi(min = 0, max = 100): number;
+randi(min = 1, max = 1): number;
 
 // Returns `true` or `false` based on random chance (p)
 // example: chance(0.25) ? '25% true' : '75% false'
@@ -282,4 +284,7 @@ TAPX: number
 
 // the tap/click Y position
 TAPY: number
+
+// the PI's constant (≃ 3.14159...)
+PI: number
 ```
